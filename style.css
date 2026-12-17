@@ -1,0 +1,140 @@
+.hidden {
+  display: none !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #87ceeb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: white;
+  width: 90%;
+  max-width: 400px;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+#cityinput {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+#cityinput:focus {
+  border-color: #4a90e2;
+}
+
+#searchbtn {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#searchbtn:hover {
+  background-color: #357abd;
+}
+
+/* Custom dropdown */
+#suggestions {
+  list-style: none;
+  text-align: left;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+#suggestions li {
+  padding: 10px;
+  cursor: pointer;
+}
+
+#suggestions li:hover {
+  background-color: #f2f6fa;
+}
+
+#loading {
+  color: #4a90e2;
+  font-weight: bold;
+}
+
+#error {
+  color: #d9534f;
+  background-color: #fdecea;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+#cityName {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+#icon {
+  font-size: 70px;
+}
+
+#temperature {
+  font-size: 40px;
+  font-weight: bold;
+  color: #333;
+}
+
+#condition {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+#humidity,
+#wind {
+  font-size: 16px;
+  color: #444;
+  background-color: #f2f6fa;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+@media (max-width: 400px) {
+  h1 {
+    font-size: 24px;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+}
